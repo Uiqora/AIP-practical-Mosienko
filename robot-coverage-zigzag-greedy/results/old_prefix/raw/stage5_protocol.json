@@ -1,0 +1,48 @@
+{
+  "maps": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8"
+  ],
+  "scales": [
+    20,
+    40,
+    80
+  ],
+  "algorithms": [
+    "zigzag_rows",
+    "zigzag_cols",
+    "greedy_g1",
+    "greedy_g2"
+  ],
+  "seed": 20260101,
+  "n_random": 20,
+  "n_rows": 2304,
+  "seconds": 39.0,
+  "zigzag_start_mode": "prefix",
+  "columns": [
+    "map",
+    "scale",
+    "algorithm",
+    "orientation",
+    "start",
+    "N",
+    "V",
+    "segments",
+    "L",
+    "K",
+    "K180",
+    "rho",
+    "C",
+    "T",
+    "E",
+    "rows_multi",
+    "cols_multi",
+    "start_kind"
+  ]
+}
